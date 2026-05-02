@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f5eb;
+  --foreground: #1f2f1d;
+  --card: rgba(255, 255, 255, 0.72);
+  --card-strong: rgba(255, 252, 244, 0.92);
+  --brand: #2f7d32;
+  --brand-strong: #1f5b1f;
+  --brand-soft: #dceec9;
+  --accent: #ef7e3c;
+  --accent-soft: #ffd5a4;
+  --line: rgba(31, 47, 29, 0.12);
+  --shadow: 0 18px 50px rgba(58, 91, 38, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(220, 238, 201, 0.9), transparent 34%),
+    radial-gradient(circle at top right, rgba(255, 213, 164, 0.45), transparent 28%),
+    linear-gradient(180deg, #f8f8f0 0%, #f4f0e2 100%);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.shell {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.glass {
+  background: var(--card);
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.section-space {
+  padding: 4.5rem 0;
+}
+
+.section-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1;
+  margin: 0;
+}
+
+.section-copy {
+  color: rgba(31, 47, 29, 0.75);
+  line-height: 1.7;
+}
+
+.cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--brand) 0%, #5ca43e 100%);
+  color: white;
+  padding: 0.95rem 1.45rem;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(47, 125, 50, 0.24);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 28px rgba(47, 125, 50, 0.3);
+}
+
+.cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--brand-strong);
+  padding: 0.95rem 1.45rem;
+  font-weight: 700;
+  border: 1px solid rgba(47, 125, 50, 0.18);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  padding: 0.5rem 0.85rem;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--brand-strong);
+  border: 1px solid rgba(47, 125, 50, 0.14);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
